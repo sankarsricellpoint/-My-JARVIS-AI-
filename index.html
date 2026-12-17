@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06121f"><link rel="manifest" href="manifest.webmanifest">
+<title>J.A.R.V.I.S.</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="brand"><span class="dot"></span><div><b>J.A.R.V.I.S.</b><small>PERSONAL AI SYSTEM</small></div></div><div class="status"><i></i> SYSTEM ONLINE</div></header>
+  <main>
+    <section class="core-wrap">
+      <div class="ring ring-a"></div><div class="ring ring-b"></div><div class="core"><div class="core-inner"><span>J</span></div></div>
+      <div class="core-caption">VOICE INTERFACE <span>•</span> READY</div>
+    </section>
+    <section class="welcome"><p class="eyebrow">GOOD DAY</p><h1>How can I help?</h1><p id="statusText">Tap the microphone and speak to JARVIS.</p></section>
+    <section class="chat" id="chat" aria-live="polite"><div class="msg jarvis"><b>JARVIS</b><p>All systems are standing by. What would you like me to do?</p></div></section>
+    <div class="controls"><button id="mic" class="mic" aria-label="Start voice input"><span>🎙</span></button><div><b id="micLabel">TAP TO SPEAK</b><small>or type a message below</small></div></div>
+    <form id="composer"><input id="prompt" autocomplete="off" placeholder="Ask JARVIS anything…"><button aria-label="Send">➤</button></form>
+    <div class="quick"><button data-q="What time is it?">TIME</button><button data-q="What can you do?">CAPABILITIES</button><button data-q="Open YouTube">OPEN YOUTUBE</button></div>
+  </main>
+  <footer>JARVIS MOBILE INTERFACE <span>•</span> BROWSER VOICE MODE</footer>
+</div>
+<script src="app.js"></script>
+</body></html>
